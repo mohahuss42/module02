@@ -1,0 +1,26 @@
+CLEANING DONE
+- Duplicates removed: 7 (IDs: 1062, 1063, 1064, 1065, 1066, 1067, 1068 — kept lowest ID per duplicate pair and coalesced missing email contacts, such as merging `workshop.vega@mail.gal` from ID 1068 into ID 1039).
+- Client names standardised: Trimmed leading/trailing whitespace and normalised ALL-CAPS entries (`LIGHTS ORION`, `BOUTIQUE STELLAR`) to title case.
+- Planet names standardised: Unified 19 spelling, accent, abbreviation, and casing variants into 6 canonical planet names (`Betelgeuse V`, `Han Wavel`, `Magrathea`, `Santraginus V`, `Ursa Minor Beta`, `Vogsphere`).
+- Dates formatted: Converted mixed formats (`DD.MM.YY`, `DD/MM/YYYY`, `Month DD, YYYY`, and ISO strings) into `YYYY-MM-DD`.
+- Revenue cleaned: Removed currency symbols/codes (`€`, `EUR`) and spaces, replaced decimal commas with dots to produce clean numeric floats, and left unrecorded amounts blank.
+- Statuses unified: Mapped all variants (`ACTIVE`, `Active`, `actif`, `yes` -> `active`; `INACTIVE`, `Inactive`, `inactif`, `no` -> `inactive`).
+
+ACTIVE CLIENTS TO FOLLOW UP
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Protect the top 5 accounts that drive 37.1% of total revenue: Decor Arcturus (€83,963.23), Lights Orion (€80,896.51), Lights Arcturus (€80,642.40), Bazaar Eclipse (€74,358.10), and Decor Zenith (€73,084.88) together generated €392,945.12 out of €1,059,764.79 last year. Prioritise proactive account check-ins with these 5 active clients—and focus on maintaining supply continuity to Santraginus V (€246,952.27; 23.3% of revenue) and Vogsphere (€243,874.30; 23.0%)—so the move to Magrathea causes zero disruption.
+2. Launch an immediate local win-back and expansion push on Magrathea: Magrathea currently accounts for only 10.0% of total revenue (€105,850.48), and 44.1% of that (€46,638.44) sits with a single inactive account, Decor Orion (last order 7418-09-10). Re-engaging Decor Orion on-site upon arrival—alongside nurturing Magrathea's active accounts (Boutique Celestial at €26,768.18, House of the North at €19,623.58, and Workshop Celestial at €11,247.76)—offers the fastest local revenue upside.
+3. Re-engage the 10 dormant "active" accounts and high-value churned clients: Ten clients still marked active have placed no orders since 7416–7417 (generating €0 in 7418 across Betelgeuse V, Ursa Minor Beta, and Han Wavel) and should either be reactivated or reclassified. In parallel, target high-value inactive accounts from 7418 for win-back campaigns—especially Bazaar Pulsar (€26,815.06, Han Wavel), Bazaar Andromeda (€22,176.37, Betelgeuse V), and Decor Stellar (€18,125.84, Santraginus V), which represent €67,117.27 in recoverable annual revenue.

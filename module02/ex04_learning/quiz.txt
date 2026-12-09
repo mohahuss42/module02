@@ -1,0 +1,24 @@
+QUESTION 1
+- Question: Pizza Time 🍕: You and your friends have a giant pizza cut into 8 equal slices. You eat 5 slices because you're super hungry! What fraction of the pizza did you eat?
+- AI's answer: 5/8 — You ate 5 slices (top number) out of 8 equal slices altogether (bottom number).
+- Check: ✅ correct
+
+QUESTION 2
+- Question: Chocolate Bar Trick 🍫: Maya eats 1/2 of a chocolate bar. Leo eats 2/4 of the exact same size chocolate bar. Who ate more chocolate, or did they eat the exact same amount?
+- AI's answer: They ate the exact same amount! — 2/4 and 1/2 are equal (both are half of the bar).
+- Check: ✅ correct
+
+QUESTION 3
+- Question: Monster Cookies 🍪: Would you rather have 1/3 of a giant cookie or 1/10 of the same giant cookie if you want the BIGGEST piece?
+- AI's answer: 1/3 of the cookie — Cutting a cookie into 3 pieces gives you way bigger chunks than cutting it into 10 tiny pieces!
+- Check: ✅ correct
+
+QUESTION 4
+- Question: Toy Cars 🏎️: You have 15 toy cars in a box. You let your little brother play with 1/3 of them. How many cars did you give him?
+- AI's answer: 5 toy cars — If you split 15 cars into 3 equal groups, each group has 5 cars (15 ÷ 3 = 5).
+- Check: ✅ correct
+
+QUESTION 5
+- Question: Potion Mixing 🧪: A magic potion needs 1/4 cup of dragon juice and 2/4 cup of unicorn sparkles. How much potion do you have in total?
+- AI's answer: 3/4 of a cup — Since the bottom numbers are the same (4), just add the top numbers: 1 + 2 = 3, which makes 3/4!
+- Check: ✅ correct
